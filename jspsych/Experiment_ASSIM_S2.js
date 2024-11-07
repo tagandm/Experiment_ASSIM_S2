@@ -451,7 +451,7 @@ var session_id = jsPsych.data.getURLVariable('SESSION_ID');
 //Save data ---------------------------------------------------------------------------------
 const subject_id = jsPsych.randomization.randomID(10);
 const filename = `${subject_id}.csv`;
-const experiment_id = "XXXX";
+const experiment_id = "Ifk3vOmiqAzE";
 
 jsPsych.data.addProperties({
   subject_id: subject_id,
