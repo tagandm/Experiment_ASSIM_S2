@@ -440,7 +440,7 @@ var prolific = {
   trial_duration: 3000,
   choices: "NO_KEYS",
   on_finish: function(){
-  window.location.href = "https://app.prolific.com/submissions/complete?cc=XXXXX";
+  window.location.href = "https://app.prolific.com/submissions/complete?cc=C1M3ZJTT";
   }
 };
 
