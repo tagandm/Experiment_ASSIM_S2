@@ -219,13 +219,13 @@ var question = {
       options: function(){if (button_randomization == "vaccine_high"){
         return [
           "Patients are less likely to fall sick after receiving the vaccine",
-          "Patients are equally likely ro fall sick after receiving the vaccine or the placebo",
+          "Patients are equally likely to fall sick after receiving the vaccine or the placebo",
           "Patients are less likely to fall sick after receiving the placebo"
           ];
       } else if (button_randomization == "vaccine_low"){
         return [
           "Patients are less likely to fall sick after receiving the placebo",
-          "Patients are equally likely ro fall sick after receiving the vaccine or the placebo",
+          "Patients are equally likely to fall sick after receiving the vaccine or the placebo",
           "Patients are less likely to fall sick after receiving the vaccine"
         ];
       } else {
@@ -272,7 +272,7 @@ var conditional_slider = {
   timeline: [slider],
   conditional_function: function() {
     var response = jsPsych.data.get().last().values()[0].response.Q0;
-    if (response == "Patients are equally likely ro fall sick after receiving the vaccine or the placebo") {
+    if (response == "Patients are equally likely to fall sick after receiving the vaccine or the placebo") {
       return false;
     } else {
       return true;
