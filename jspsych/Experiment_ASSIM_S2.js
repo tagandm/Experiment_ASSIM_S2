@@ -218,15 +218,15 @@ var question = {
       prompt: "<p>On the basis of the information you have gathered, you think that:</p>",
       options: function(){if (button_randomization == "vaccine_high"){
         return [
-          "Patients have a lower chance of falling ill with the vaccine",
-          "Patients have as much chance of falling ill with the vaccine as with the placebo",
-          "Patients have a lower chance of falling ill with the placebo"
+          "Patients are less likely to fall sick after receiving the vaccine",
+          "Patients are equally likely ro fall sick after receiving the vaccine or the placebo",
+          "Patients are less likely to fall sick after receiving the placebo"
           ];
       } else if (button_randomization == "vaccine_low"){
         return [
-          "Patients have a lower chance of falling ill with the placebo",
-          "Patients have as much chance of falling ill with the vaccine as with the placebo",
-          "Patients have a lower chance of falling ill with the vaccine"
+          "Patients are less likely to fall sick after receiving the placebo",
+          "Patients are equally likely ro fall sick after receiving the vaccine or the placebo",
+          "Patients are less likely to fall sick after receiving the vaccine"
         ];
       } else {
         return "<p>Erreur : réponse inattendue.</p>";
@@ -252,10 +252,10 @@ var slider = {
   stimulus: function() {
     var response = jsPsych.data.get().last().values()[0].response.Q0;
     var question_text = "";
-    if (response == "Patients have a lower chance of falling ill with the vaccine") {
-      question_text = "How likely do you think people are to falling ill with the vaccine?";
-    } else if (response == "Patients have a lower chance of falling ill with the placebo") {
-      question_text = "How likely do you think people are to falling ill with the placebo?";
+    if (response == "Patients are less likely to fall sick after receiving the vaccine") {
+      question_text = "You just said participants are better off to receive the vaccine than the placebo. To be more specific, how much less likely do you think patients who received the vaccine (instead of the placebo) are to fall sick?";
+    } else if (response == "Patients are less likely to fall sick after receiving the placebo") {
+      question_text = "You just said participants are better off to receive the placebo than the vaccine. To be more specific, how much less likely do you think patients who received the placebo (instead of the vaccine) are to fall sick?";
     } else {
       question_text = "Erreur : réponse inattendue.";
     }
@@ -272,7 +272,7 @@ var conditional_slider = {
   timeline: [slider],
   conditional_function: function() {
     var response = jsPsych.data.get().last().values()[0].response.Q0;
-    if (response == "Patients have as much chance of falling ill with the vaccine as with the placebo") {
+    if (response == "Patients are equally likely ro fall sick after receiving the vaccine or the placebo") {
       return false;
     } else {
       return true;
