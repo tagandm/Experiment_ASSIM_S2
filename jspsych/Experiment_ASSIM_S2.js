@@ -195,7 +195,7 @@ var feedback = {
   stimulus: function(){
     return `
     <img style= 'width: 250px;' src="${jsPsych.timelineVariable('image')}"></img>
-    <p class='instructions'>The patient ${jsPsych.timelineVariable('diagnostic')}!</p>`;
+    <p class='instructions' style='text-align: center;'>The patient ${jsPsych.timelineVariable('diagnostic')}!</p>`;
   },
   choices: ['Continue'],
 };
