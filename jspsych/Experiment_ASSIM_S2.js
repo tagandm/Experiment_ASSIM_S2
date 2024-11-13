@@ -253,9 +253,11 @@ var slider = {
     var response = jsPsych.data.get().last().values()[0].response.Q0;
     var question_text = "";
     if (response == "Patients are less likely to fall sick after receiving the vaccine") {
-      question_text = "You just said participants are better off to receive the vaccine than the placebo. To be more specific, how much less likely do you think patients who received the vaccine (instead of the placebo) are to fall sick?";
+      question_text = "<p class='instructions'>You just said participants are better off to receive the vaccine than the placebo.<br>" +
+      "To be more specific, how much less likely do you think patients who received the vaccine (instead of the placebo) are to fall sick?</p>";
     } else if (response == "Patients are less likely to fall sick after receiving the placebo") {
-      question_text = "You just said participants are better off to receive the placebo than the vaccine. To be more specific, how much less likely do you think patients who received the placebo (instead of the vaccine) are to fall sick?";
+      question_text = "<p class='instructions'>You just said participants are better off to receive the placebo than the vaccine.<br>" + 
+      "To be more specific, how much less likely do you think patients who received the placebo (instead of the vaccine) are to fall sick?</p>";
     } else {
       question_text = "Erreur : réponse inattendue.";
     }
@@ -437,7 +439,7 @@ var prolific = {
   type: jsPsychHtmlKeyboardResponse,
   stimulus: "<p class='instructions'>You have finished the last task. Thanks for participating!</p>"+
   "<p class='instructions'>Please wait a moment, you will automatically be redirected to prolific.</p>",
-  trial_duration: 3000,
+  trial_duration: 2000,
   choices: "NO_KEYS",
   on_finish: function(){
   window.location.href = "https://app.prolific.com/submissions/complete?cc=C1M3ZJTT";
