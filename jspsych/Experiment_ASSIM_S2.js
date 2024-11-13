@@ -67,7 +67,7 @@ var consigne = {
   stimulus:
   "<p class= 'instructions_questionnary bold'>Please read these instructions very carefully.</p>" +
   "<p class= 'instructions_questionnary'>Imagine you are a medical researcher studying a (fictional) disease called the Vonne syndrome. " +
-  "You have developed a vaccine that you believe could prevent this disease. Your role is to test the effectiveness of this vaccine.</p>" +
+  "You have developed a vaccine that you believe could prevent this disease. Your role is to test the effectiveness of this vaccine. </p>" +
   "<p class= 'instructions_questionnary'>To do so, you will expose healthy individuals to the disease. " +
   "Depending on the instructions, you will administer either the vaccine or a placebo injection." +
   "The placebo injection looks like the vaccine but does not contain any active substance that could affect health. " +
