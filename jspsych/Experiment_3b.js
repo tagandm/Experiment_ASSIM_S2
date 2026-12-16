@@ -475,24 +475,24 @@ var save_data = {
 
 //timeline
 timeline.push 
-  (//browser_check,
+  (browser_check,
   welcome,
-  //consent,
-  //consigne,
-  //procedure_testing,
-  //question,
-  //conditional_slider,
-  //attention_check,
-  //instruction_questionnary,
-  //cmq_questionnary,
-  //bcti_questionnary,
-  //instruction_demographic_questionnary,
-  //gender,
-  //age,
-  //comment,
-  //waiting_demand,
-  //save_data, 
-  //prolific 
+  consent,
+  consigne,
+  procedure_testing,
+  question,
+  conditional_slider,
+  attention_check,
+  instruction_questionnary,
+  cmq_questionnary,
+  bcti_questionnary,
+  instruction_demographic_questionnary,
+  gender,
+  age,
+  comment,
+  waiting_demand,
+  save_data, 
+  prolific 
 )
 
 jsPsych.run(timeline)
