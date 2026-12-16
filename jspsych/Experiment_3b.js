@@ -1,7 +1,7 @@
 // LICENCE -----------------------------------------------------------------------------
 
 // Copyright 2024 - Maude Tagand & Dominique Muller
-// ASSIM_STUDY 2
+// Are Believers in Conspiracy Theories Less Likely to Change their Mind? study 3b
 
 // Initialize jsPsych -----------------------------------------------------------------
 var jsPsych = initJsPsych({
@@ -453,7 +453,7 @@ var session_id = jsPsych.data.getURLVariable('SESSION_ID');
 //Save data ---------------------------------------------------------------------------------
 const subject_id = jsPsych.randomization.randomID(10);
 const filename = `${subject_id}.csv`;
-const experiment_id = "Ifk3vOmiqAzE";
+const experiment_id = "dIwmkEjwH4Xg";
 
 jsPsych.data.addProperties({
   subject_id: subject_id,
@@ -496,3 +496,5 @@ timeline.push
 )
 
 jsPsych.run(timeline)
+
+git clone https://github.com/tagandm/Experiment_ASSIM_S2.git
