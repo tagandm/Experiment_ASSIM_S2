@@ -496,5 +496,3 @@ timeline.push
 )
 
 jsPsych.run(timeline)
-
-git clone https://github.com/tagandm/Experiment_ASSIM_S2.git
